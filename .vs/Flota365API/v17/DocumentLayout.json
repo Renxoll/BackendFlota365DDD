@@ -1,0 +1,792 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\infrastructure\\mediator\\cortex\\configuration\\loggingcommandbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\infrastructure\\mediator\\cortex\\configuration\\loggingcommandbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\infrastructure\\persistance\\efc\\repositories\\vehiclerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\infrastructure\\persistance\\efc\\repositories\\vehiclerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\domain\\model\\valueobjects\\licenseplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\domain\\model\\valueobjects\\licenseplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\infrastructure\\persistance\\efc\\configuration\\extensions\\modelbuilderextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\infrastructure\\persistance\\efc\\configuration\\extensions\\modelbuilderextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\application\\internal\\eventhandlers\\ieventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\application\\internal\\eventhandlers\\ieventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\domain\\repositories\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\domain\\repositories\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\domain\\repositories\\iunittowork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\domain\\repositories\\iunittowork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\infrastructure\\persistance\\efc\\configuration\\extensions\\modelbuilderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\infrastructure\\persistance\\efc\\configuration\\extensions\\modelbuilderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\infrastructure\\persistance\\efc\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\infrastructure\\persistance\\efc\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\infrastructure\\persistance\\efc\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\infrastructure\\persistance\\efc\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\infrastructure\\persistance\\efc\\configuration\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\infrastructure\\persistance\\efc\\configuration\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\infrastructure\\persistance\\efc\\configuration\\extensions\\stringextensionsbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\infrastructure\\persistance\\efc\\configuration\\extensions\\stringextensionsbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\infrastructure\\persistance\\efc\\configuration\\extensions\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\infrastructure\\persistance\\efc\\configuration\\extensions\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\flota365api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\flota365api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\infrastructure\\interfaces\\asp\\configuration\\extensions\\requestauthorizationmiddlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\infrastructure\\interfaces\\asp\\configuration\\extensions\\requestauthorizationmiddlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\infrastructure\\interfaces\\asp\\middlewares\\requestauthorizationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\infrastructure\\interfaces\\asp\\middlewares\\requestauthorizationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\infrastructure\\settings\\tokensettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\infrastructure\\settings\\tokensettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\interfaces\\rest\\transform\\updatestatuscommandfromresourceassembler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\interfaces\\rest\\transform\\updatestatuscommandfromresourceassembler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\interfaces\\rest\\resources\\createvehicleresource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\interfaces\\rest\\resources\\createvehicleresource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\application\\internal\\commandservices\\vehiclecommandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\application\\internal\\commandservices\\vehiclecommandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\application\\acl\\vehiclescontextfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\application\\acl\\vehiclescontextfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\domain\\model\\aggregates\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\domain\\model\\aggregates\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\domain\\model\\queries\\getallvehiclesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\domain\\model\\queries\\getallvehiclesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\domain\\model\\commands\\createvehiclecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\domain\\model\\commands\\createvehiclecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\domain\\model\\commands\\updatemileagecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\domain\\model\\commands\\updatemileagecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\infrastructure\\interfaces\\asp\\configuration\\kebabcaseroutenamingconvention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\infrastructure\\interfaces\\asp\\configuration\\kebabcaseroutenamingconvention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\infrastructure\\interfaces\\asp\\configuration\\extensions\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\infrastructure\\interfaces\\asp\\configuration\\extensions\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\infrastructure\\mediator\\cortex\\configuration\\icommandpipelinebehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\infrastructure\\mediator\\cortex\\configuration\\icommandpipelinebehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\interfaces\\rest\\transform\\vehicleresourcefromentityassembler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\interfaces\\rest\\transform\\vehicleresourcefromentityassembler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\domain\\model\\events\\ievent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\domain\\model\\events\\ievent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\interfaces\\rest\\vehiclescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\interfaces\\rest\\vehiclescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\shared\\infrastructure\\mediator\\cortex\\configuration\\commandhandlerdelegate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\shared\\infrastructure\\mediator\\cortex\\configuration\\commandhandlerdelegate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\application\\internal\\queryservices\\vehiclequeryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\application\\internal\\queryservices\\vehiclequeryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\domain\\model\\commands\\assigndrivercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\domain\\model\\commands\\assigndrivercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\domain\\model\\commands\\setservicedatecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\domain\\model\\commands\\setservicedatecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\domain\\model\\commands\\updatestatuscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\domain\\model\\commands\\updatestatuscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\domain\\model\\queries\\getvehiclebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\domain\\model\\queries\\getvehiclebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\domain\\model\\queries\\getvehiclebylicenseplatequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\domain\\model\\queries\\getvehiclebylicenseplatequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\domain\\repositories\\ivehiclerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\domain\\repositories\\ivehiclerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\domain\\services\\ivehiclecommandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\domain\\services\\ivehiclecommandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\interfaces\\acl\\ivehiclescontextfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\interfaces\\acl\\ivehiclescontextfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\vehicles\\interfaces\\rest\\resources\\setservicedataresource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\vehicles\\interfaces\\rest\\resources\\setservicedataresource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|c:\\users\\user\\desktop\\final app\\flota365api\\flota365api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F9B805F8-0DA7-45BA-A492-30984C891E0C}|Flota365API\\Flota365API.csproj|solutionrelative:flota365api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IBaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Domain\\Repositories\\IBaseRepository.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Domain\\Repositories\\IBaseRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Domain\\Repositories\\IBaseRepository.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Domain\\Repositories\\IBaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:09:08.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IEventHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Application\\Internal\\EventHandlers\\IEventHandler.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Application\\Internal\\EventHandlers\\IEventHandler.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Application\\Internal\\EventHandlers\\IEventHandler.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Application\\Internal\\EventHandlers\\IEventHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:52:26.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ModelBuilderExtension.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Infrastructure\\Persistance\\EFC\\Configuration\\Extensions\\ModelBuilderExtension.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Infrastructure\\Persistance\\EFC\\Configuration\\Extensions\\ModelBuilderExtension.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Infrastructure\\Persistance\\EFC\\Configuration\\Extensions\\ModelBuilderExtension.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Infrastructure\\Persistance\\EFC\\Configuration\\Extensions\\ModelBuilderExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:11:08.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VehicleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Infrastructure\\Persistance\\EFC\\Repositories\\VehicleRepository.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Infrastructure\\Persistance\\EFC\\Repositories\\VehicleRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Infrastructure\\Persistance\\EFC\\Repositories\\VehicleRepository.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Infrastructure\\Persistance\\EFC\\Repositories\\VehicleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:11:12.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoggingCommandBehavior.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Mediator\\Cortex\\Configuration\\LoggingCommandBehavior.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Infrastructure\\Mediator\\Cortex\\Configuration\\LoggingCommandBehavior.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Mediator\\Cortex\\Configuration\\LoggingCommandBehavior.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Infrastructure\\Mediator\\Cortex\\Configuration\\LoggingCommandBehavior.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:00:54.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Program.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Program.cs",
+              "RelativeToolTip": "Flota365API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:45:04.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LicensePlate.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\ValueObjects\\LicensePlate.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Domain\\Model\\ValueObjects\\LicensePlate.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\ValueObjects\\LicensePlate.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Domain\\Model\\ValueObjects\\LicensePlate.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwCoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:46:18.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IUnitToWork.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Domain\\Repositories\\IUnitToWork.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Domain\\Repositories\\IUnitToWork.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Domain\\Repositories\\IUnitToWork.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Domain\\Repositories\\IUnitToWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:09:18.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ModelBuilderExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Configuration\\Extensions\\ModelBuilderExtensions.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Configuration\\Extensions\\ModelBuilderExtensions.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Configuration\\Extensions\\ModelBuilderExtensions.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Configuration\\Extensions\\ModelBuilderExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:09:47.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Repositories\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Repositories\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Repositories\\UnitOfWork.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Repositories\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:10:06.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Repositories\\BaseRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:10:02.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Configuration\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Configuration\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Configuration\\AppDbContext.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Configuration\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:09:58.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StringExtensionsBase.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Configuration\\Extensions\\StringExtensionsBase.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Configuration\\Extensions\\StringExtensionsBase.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Configuration\\Extensions\\StringExtensionsBase.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Configuration\\Extensions\\StringExtensionsBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T18:35:56.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StringExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Configuration\\Extensions\\StringExtensions.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Configuration\\Extensions\\StringExtensions.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Configuration\\Extensions\\StringExtensions.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Infrastructure\\Persistance\\EFC\\Configuration\\Extensions\\StringExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:09:52.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Flota365API",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Flota365API.csproj",
+              "RelativeDocumentMoniker": "Flota365API\\Flota365API.csproj",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Flota365API.csproj",
+              "RelativeToolTip": "Flota365API\\Flota365API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-17T21:07:32.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RequestAuthorizationMiddlewareExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Interfaces\\ASP\\Configuration\\Extensions\\RequestAuthorizationMiddlewareExtensions.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Infrastructure\\Interfaces\\ASP\\Configuration\\Extensions\\RequestAuthorizationMiddlewareExtensions.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Interfaces\\ASP\\Configuration\\Extensions\\RequestAuthorizationMiddlewareExtensions.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Infrastructure\\Interfaces\\ASP\\Configuration\\Extensions\\RequestAuthorizationMiddlewareExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T20:58:14.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RequestAuthorizationMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Interfaces\\ASP\\Middlewares\\RequestAuthorizationMiddleware.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Infrastructure\\Interfaces\\ASP\\Middlewares\\RequestAuthorizationMiddleware.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Interfaces\\ASP\\Middlewares\\RequestAuthorizationMiddleware.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Infrastructure\\Interfaces\\ASP\\Middlewares\\RequestAuthorizationMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T20:57:40.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TokenSettings.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Infrastructure\\Settings\\TokenSettings.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Infrastructure\\Settings\\TokenSettings.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Infrastructure\\Settings\\TokenSettings.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Infrastructure\\Settings\\TokenSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T19:38:13.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreateVehicleResource.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Interfaces\\REST\\Resources\\CreateVehicleResource.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Interfaces\\REST\\Resources\\CreateVehicleResource.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Interfaces\\REST\\Resources\\CreateVehicleResource.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Interfaces\\REST\\Resources\\CreateVehicleResource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T19:20:26.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "VehiclesContextFacade.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Application\\ACL\\VehiclesContextFacade.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Application\\ACL\\VehiclesContextFacade.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Application\\ACL\\VehiclesContextFacade.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Application\\ACL\\VehiclesContextFacade.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:12:44.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UpdateStatusCommandFromResourceAssembler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Interfaces\\REST\\Transform\\UpdateStatusCommandFromResourceAssembler.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Interfaces\\REST\\Transform\\UpdateStatusCommandFromResourceAssembler.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Interfaces\\REST\\Transform\\UpdateStatusCommandFromResourceAssembler.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Interfaces\\REST\\Transform\\UpdateStatusCommandFromResourceAssembler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:07:16.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Flota365API\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\WeatherForecast.cs",
+              "RelativeToolTip": "Flota365API\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:45:05.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Aggregates\\Vehicle.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Domain\\Model\\Aggregates\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Aggregates\\Vehicle.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Domain\\Model\\Aggregates\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:58:40.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "VehicleCommandService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Application\\Internal\\CommandServices\\VehicleCommandService.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Application\\Internal\\CommandServices\\VehicleCommandService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Application\\Internal\\CommandServices\\VehicleCommandService.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Application\\Internal\\CommandServices\\VehicleCommandService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:12:39.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GetAllVehiclesQuery.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Queries\\GetAllVehiclesQuery.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Domain\\Model\\Queries\\GetAllVehiclesQuery.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Queries\\GetAllVehiclesQuery.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Domain\\Model\\Queries\\GetAllVehiclesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:11:58.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CreateVehicleCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Commands\\CreateVehicleCommand.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Domain\\Model\\Commands\\CreateVehicleCommand.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Commands\\CreateVehicleCommand.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Domain\\Model\\Commands\\CreateVehicleCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:58:57.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UpdateMileageCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Commands\\UpdateMileageCommand.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Domain\\Model\\Commands\\UpdateMileageCommand.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Commands\\UpdateMileageCommand.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Domain\\Model\\Commands\\UpdateMileageCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:12:06.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "KebabCaseRouteNamingConvention.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Interfaces\\ASP\\Configuration\\KebabCaseRouteNamingConvention.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Infrastructure\\Interfaces\\ASP\\Configuration\\KebabCaseRouteNamingConvention.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Interfaces\\ASP\\Configuration\\KebabCaseRouteNamingConvention.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Infrastructure\\Interfaces\\ASP\\Configuration\\KebabCaseRouteNamingConvention.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:09:25.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "StringExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Interfaces\\ASP\\Configuration\\Extensions\\StringExtensions.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Infrastructure\\Interfaces\\ASP\\Configuration\\Extensions\\StringExtensions.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Interfaces\\ASP\\Configuration\\Extensions\\StringExtensions.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Infrastructure\\Interfaces\\ASP\\Configuration\\Extensions\\StringExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:09:32.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ICommandPipelineBehavior.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Mediator\\Cortex\\Configuration\\ICommandPipelineBehavior.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Infrastructure\\Mediator\\Cortex\\Configuration\\ICommandPipelineBehavior.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Mediator\\Cortex\\Configuration\\ICommandPipelineBehavior.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Infrastructure\\Mediator\\Cortex\\Configuration\\ICommandPipelineBehavior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:18:54.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "VehicleResourceFromEntityAssembler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Interfaces\\REST\\Transform\\VehicleResourceFromEntityAssembler.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Interfaces\\REST\\Transform\\VehicleResourceFromEntityAssembler.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Interfaces\\REST\\Transform\\VehicleResourceFromEntityAssembler.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Interfaces\\REST\\Transform\\VehicleResourceFromEntityAssembler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:07:15.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IEvent.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Domain\\Model\\Events\\IEvent.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Domain\\Model\\Events\\IEvent.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Domain\\Model\\Events\\IEvent.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Domain\\Model\\Events\\IEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:52:34.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "VehiclesController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Interfaces\\REST\\VehiclesController.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Interfaces\\REST\\VehiclesController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Interfaces\\REST\\VehiclesController.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Interfaces\\REST\\VehiclesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:06:15.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CommandHandlerDelegate.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Mediator\\Cortex\\Configuration\\CommandHandlerDelegate.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Shared\\Infrastructure\\Mediator\\Cortex\\Configuration\\CommandHandlerDelegate.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Shared\\Infrastructure\\Mediator\\Cortex\\Configuration\\CommandHandlerDelegate.cs",
+              "RelativeToolTip": "Flota365API\\Shared\\Infrastructure\\Mediator\\Cortex\\Configuration\\CommandHandlerDelegate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:19:11.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "VehicleQueryService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Application\\Internal\\QueryServices\\VehicleQueryService.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Application\\Internal\\QueryServices\\VehicleQueryService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Application\\Internal\\QueryServices\\VehicleQueryService.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Application\\Internal\\QueryServices\\VehicleQueryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:12:36.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AssignDriverCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Commands\\AssignDriverCommand.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Domain\\Model\\Commands\\AssignDriverCommand.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Commands\\AssignDriverCommand.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Domain\\Model\\Commands\\AssignDriverCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:12:17.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SetServiceDateCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Commands\\SetServiceDateCommand.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Domain\\Model\\Commands\\SetServiceDateCommand.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Commands\\SetServiceDateCommand.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Domain\\Model\\Commands\\SetServiceDateCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:12:08.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UpdateStatusCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Commands\\UpdateStatusCommand.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Domain\\Model\\Commands\\UpdateStatusCommand.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Commands\\UpdateStatusCommand.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Domain\\Model\\Commands\\UpdateStatusCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:12:00.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GetVehicleByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Queries\\GetVehicleByIdQuery.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Domain\\Model\\Queries\\GetVehicleByIdQuery.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Queries\\GetVehicleByIdQuery.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Domain\\Model\\Queries\\GetVehicleByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:11:56.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "GetVehicleByLicensePlateQuery.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Queries\\GetVehicleByLicensePlateQuery.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Domain\\Model\\Queries\\GetVehicleByLicensePlateQuery.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Model\\Queries\\GetVehicleByLicensePlateQuery.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Domain\\Model\\Queries\\GetVehicleByLicensePlateQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:11:54.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IVehicleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Repositories\\IVehicleRepository.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Domain\\Repositories\\IVehicleRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Repositories\\IVehicleRepository.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Domain\\Repositories\\IVehicleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:07:23.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IVehicleCommandService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Services\\IVehicleCommandService.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Domain\\Services\\IVehicleCommandService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Domain\\Services\\IVehicleCommandService.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Domain\\Services\\IVehicleCommandService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:07:21.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IVehiclesContextFacade.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Interfaces\\ACL\\IVehiclesContextFacade.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Interfaces\\ACL\\IVehiclesContextFacade.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Interfaces\\ACL\\IVehiclesContextFacade.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Interfaces\\ACL\\IVehiclesContextFacade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:07:18.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SetServiceDataResource.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Interfaces\\REST\\Resources\\SetServiceDataResource.cs",
+              "RelativeDocumentMoniker": "Flota365API\\Vehicles\\Interfaces\\REST\\Resources\\SetServiceDataResource.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Vehicles\\Interfaces\\REST\\Resources\\SetServiceDataResource.cs",
+              "RelativeToolTip": "Flota365API\\Vehicles\\Interfaces\\REST\\Resources\\SetServiceDataResource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:07:17.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Flota365API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Flota365API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-17T15:44:57.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\appsettings.json",
+              "RelativeDocumentMoniker": "Flota365API\\appsettings.json",
+              "ToolTip": "C:\\Users\\user\\Desktop\\final app\\Flota365API\\Flota365API\\appsettings.json",
+              "RelativeToolTip": "Flota365API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-17T15:44:52.682Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

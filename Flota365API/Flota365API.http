@@ -1,0 +1,6 @@
+@Flota365API_HostAddress = http://localhost:5193
+
+GET {{Flota365API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
